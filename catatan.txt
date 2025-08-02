@@ -1,0 +1,5 @@
+http://localhost:8000/tasks
+# cd htdocs/todo
+# php artisan migrate
+# php artisan serve
+nama php .todolist_db
